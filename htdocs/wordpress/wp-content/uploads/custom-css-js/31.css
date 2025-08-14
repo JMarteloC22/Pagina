@@ -1,0 +1,14 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.animar-slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease-out;
+}
+
+.animar-slide-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

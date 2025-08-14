@@ -1,0 +1,31 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Animación de escritura automática sin contar caracteres */
+.typing-effect {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: .15em solid currentColor; /* cursor */
+  
+  /* Configuración de velocidad */
+  animation:
+    typing calc(0.12s * var(--char-count, 30)) steps(var(--char-count, 30), end) forwards,
+    blink 0.75s step-end infinite;
+  
+  /* valor por defecto para no tener que escribirlo en cada etiqueta */
+  --char-count: 30; /* ajusta si normalmente tienes párrafos más largos o cortos */
+}
+
+/* Animación de escritura */
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* Parpadeo del cursor */
+@keyframes blink {
+  from, to { border-color: transparent; }
+  50%      { border-color: currentColor; }
+}
+</style>
+<!-- end Simple Custom CSS and JS -->
